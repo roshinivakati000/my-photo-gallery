@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Photo Gallery</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f9; color: #333; }
+    header { text-align: center; padding: 20px; background: #222; color: white; }
+    nav { background: #444; padding: 10px; position: sticky; top: 0; z-index: 100; }
+    nav a { color: white; margin: 0 10px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    h2 { margin-left: 20px; color: #444; padding-top: 60px; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; padding: 20px; }
+    .gallery img { width: 100%; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+    .gallery img:hover { transform: scale(1.05); }
+    .lightbox { display: none; position: fixed; z-index: 1000; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); justify-content: center; align-items: center; }
+    .lightbox img { max-width: 90%; max-height: 90%; border-radius: 10px; }
+    .lightbox.active { display: flex; }
+    .close { position: absolute; top: 20px; right: 40px; font-size: 40px; color: white; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Photo Gallery</h1>
+    <p>Automatically generated from my folders</p>
+  </header>
+<nav>
+  <a href="#Album selected photos">Album selected photos</a>
+  <a href="#Nalugu photos">Nalugu photos</a>
+  <a href="#marriage pics">marriage pics</a>
+  <a href="#selected pics">selected pics</a>
+</nav>
+<h2 id='Album selected photos'>Album selected photos</h2>
+<div class='gallery'>
+  <img src="photos_optimized/Album selected photos/A87A4880.JPG" alt="A87A4880.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A4882.JPG" alt="A87A4882.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A4900[1].JPG" alt="A87A4900[1].JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A4902.JPG" alt="A87A4902.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A4906.JPG" alt="A87A4906.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A4909.JPG" alt="A87A4909.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A4961[1].JPG" alt="A87A4961[1].JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A4972.JPG" alt="A87A4972.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A4974.JPG" alt="A87A4974.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A4975.JPG" alt="A87A4975.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A4980.JPG" alt="A87A4980.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A4994.JPG" alt="A87A4994.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5000.JPG" alt="A87A5000.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5002.JPG" alt="A87A5002.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5009.JPG" alt="A87A5009.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5031.JPG" alt="A87A5031.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5063.JPG" alt="A87A5063.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5079.JPG" alt="A87A5079.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5086[1].JPG" alt="A87A5086[1].JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5088.JPG" alt="A87A5088.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5230[1].JPG" alt="A87A5230[1].JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5234[1].JPG" alt="A87A5234[1].JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5251[1].JPG" alt="A87A5251[1].JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5260.JPG" alt="A87A5260.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5449.JPG" alt="A87A5449.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5450.JPG" alt="A87A5450.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5453.JPG" alt="A87A5453.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5458.JPG" alt="A87A5458.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5460.JPG" alt="A87A5460.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5462.JPG" alt="A87A5462.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5463.JPG" alt="A87A5463.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5465.JPG" alt="A87A5465.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5470.JPG" alt="A87A5470.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5472.JPG" alt="A87A5472.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5476.JPG" alt="A87A5476.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5489.JPG" alt="A87A5489.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5499.JPG" alt="A87A5499.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5505.JPG" alt="A87A5505.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5507.JPG" alt="A87A5507.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5541.JPG" alt="A87A5541.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5545.JPG" alt="A87A5545.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5552.JPG" alt="A87A5552.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5558.JPG" alt="A87A5558.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/A87A5580.JPG" alt="A87A5580.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6549.JPG" alt="DSC_6549.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6552.JPG" alt="DSC_6552.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6556.JPG" alt="DSC_6556.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6559.JPG" alt="DSC_6559.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6564.JPG" alt="DSC_6564.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6572.JPG" alt="DSC_6572.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6578.JPG" alt="DSC_6578.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6598.JPG" alt="DSC_6598.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6637.JPG" alt="DSC_6637.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6705.JPG" alt="DSC_6705.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6707.JPG" alt="DSC_6707.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6713.JPG" alt="DSC_6713.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6715.JPG" alt="DSC_6715.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6721.JPG" alt="DSC_6721.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6726.JPG" alt="DSC_6726.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6743.JPG" alt="DSC_6743.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6806.JPG" alt="DSC_6806.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6810.JPG" alt="DSC_6810.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6813.JPG" alt="DSC_6813.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6821.JPG" alt="DSC_6821.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6825.JPG" alt="DSC_6825.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6828.JPG" alt="DSC_6828.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6840.JPG" alt="DSC_6840.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6864.JPG" alt="DSC_6864.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6866[1].JPG" alt="DSC_6866[1].JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6874.JPG" alt="DSC_6874.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6875.JPG" alt="DSC_6875.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6883.JPG" alt="DSC_6883.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6898.JPG" alt="DSC_6898.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/DSC_6904[1].JPG" alt="DSC_6904[1].JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/PCST8473.JPG" alt="PCST8473.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/PCST8481.JPG" alt="PCST8481.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/PCST8487.JPG" alt="PCST8487.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/PCST8492.JPG" alt="PCST8492.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/PCST8496.JPG" alt="PCST8496.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/PCST8500.JPG" alt="PCST8500.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/PCST8502.JPG" alt="PCST8502.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/PCST8505.JPG" alt="PCST8505.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/PCST8507.JPG" alt="PCST8507.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/PCST8513.JPG" alt="PCST8513.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/PCST8516.JPG" alt="PCST8516.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/PCST8519.JPG" alt="PCST8519.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/PCST8524.JPG" alt="PCST8524.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/PCST8526.JPG" alt="PCST8526.JPG" loading="lazy">
+  <img src="photos_optimized/Album selected photos/image 3.jpg" alt="image 3.jpg" loading="lazy">
+  <img src="photos_optimized/Album selected photos/image 4.jpg" alt="image 4.jpg" loading="lazy">
+  <img src="photos_optimized/Album selected photos/image 5.jpg" alt="image 5.jpg" loading="lazy">
+  <img src="photos_optimized/Album selected photos/image 6.jpg" alt="image 6.jpg" loading="lazy">
+  <img src="photos_optimized/Album selected photos/image 7.jpg" alt="image 7.jpg" loading="lazy">
+  <img src="photos_optimized/Album selected photos/image 8.jpg" alt="image 8.jpg" loading="lazy">
+  <img src="photos_optimized/Album selected photos/image 9.jpg" alt="image 9.jpg" loading="lazy">
+  <img src="photos_optimized/Album selected photos/image.jpg" alt="image.jpg" loading="lazy">
+  <img src="photos_optimized/Album selected photos/image1.jpg" alt="image1.jpg" loading="lazy">
+</div>
+<h2 id='Nalugu photos'>Nalugu photos</h2>
+<div class='gallery'>
+  <img src="photos_optimized/Nalugu photos/A87A4587.JPG" alt="A87A4587.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4588.JPG" alt="A87A4588.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4589.JPG" alt="A87A4589.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4590.JPG" alt="A87A4590.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4591.JPG" alt="A87A4591.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4592.JPG" alt="A87A4592.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4593.JPG" alt="A87A4593.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4594.JPG" alt="A87A4594.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4595.JPG" alt="A87A4595.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4597.JPG" alt="A87A4597.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4598.JPG" alt="A87A4598.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4599.JPG" alt="A87A4599.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4600.JPG" alt="A87A4600.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4601.JPG" alt="A87A4601.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4602.JPG" alt="A87A4602.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4603.JPG" alt="A87A4603.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4604.JPG" alt="A87A4604.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4605.JPG" alt="A87A4605.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4606.JPG" alt="A87A4606.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4607.JPG" alt="A87A4607.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4608.JPG" alt="A87A4608.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4609.JPG" alt="A87A4609.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4610.JPG" alt="A87A4610.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4611.JPG" alt="A87A4611.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4612.JPG" alt="A87A4612.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4613.JPG" alt="A87A4613.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4614.JPG" alt="A87A4614.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4615.JPG" alt="A87A4615.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4616.JPG" alt="A87A4616.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4617.JPG" alt="A87A4617.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4618.JPG" alt="A87A4618.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4619.JPG" alt="A87A4619.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4620.JPG" alt="A87A4620.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4621.JPG" alt="A87A4621.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4622.JPG" alt="A87A4622.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4623.JPG" alt="A87A4623.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4624.JPG" alt="A87A4624.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4625.JPG" alt="A87A4625.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4626.JPG" alt="A87A4626.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4627.JPG" alt="A87A4627.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4628.JPG" alt="A87A4628.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4629.JPG" alt="A87A4629.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4630.JPG" alt="A87A4630.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4631.JPG" alt="A87A4631.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4632.JPG" alt="A87A4632.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4633.JPG" alt="A87A4633.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4634.JPG" alt="A87A4634.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4635.JPG" alt="A87A4635.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4636.JPG" alt="A87A4636.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4637.JPG" alt="A87A4637.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4638.JPG" alt="A87A4638.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4639.JPG" alt="A87A4639.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4640.JPG" alt="A87A4640.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4641.JPG" alt="A87A4641.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4642.JPG" alt="A87A4642.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4643.JPG" alt="A87A4643.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4644.JPG" alt="A87A4644.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4645.JPG" alt="A87A4645.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4646.JPG" alt="A87A4646.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4647.JPG" alt="A87A4647.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4648.JPG" alt="A87A4648.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4649.JPG" alt="A87A4649.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4650.JPG" alt="A87A4650.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4651.JPG" alt="A87A4651.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4652.JPG" alt="A87A4652.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4653.JPG" alt="A87A4653.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4654.JPG" alt="A87A4654.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4655.JPG" alt="A87A4655.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4656.JPG" alt="A87A4656.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4657.JPG" alt="A87A4657.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4659.JPG" alt="A87A4659.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4660.JPG" alt="A87A4660.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4661.JPG" alt="A87A4661.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4662.JPG" alt="A87A4662.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4663.JPG" alt="A87A4663.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4664.JPG" alt="A87A4664.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4665.JPG" alt="A87A4665.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4666.JPG" alt="A87A4666.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4667.JPG" alt="A87A4667.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4668.JPG" alt="A87A4668.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4669.JPG" alt="A87A4669.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4670.JPG" alt="A87A4670.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4671.JPG" alt="A87A4671.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4672.JPG" alt="A87A4672.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4673.JPG" alt="A87A4673.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4674.JPG" alt="A87A4674.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4676.JPG" alt="A87A4676.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4677.JPG" alt="A87A4677.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4679.JPG" alt="A87A4679.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4680.JPG" alt="A87A4680.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4681.JPG" alt="A87A4681.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4682.JPG" alt="A87A4682.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4683.JPG" alt="A87A4683.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4684.JPG" alt="A87A4684.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4685.JPG" alt="A87A4685.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4686.JPG" alt="A87A4686.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4687.JPG" alt="A87A4687.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4688.JPG" alt="A87A4688.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4689.JPG" alt="A87A4689.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4690.JPG" alt="A87A4690.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4691.JPG" alt="A87A4691.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4692.JPG" alt="A87A4692.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4693.JPG" alt="A87A4693.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4694.JPG" alt="A87A4694.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4695.JPG" alt="A87A4695.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4696.JPG" alt="A87A4696.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4697.JPG" alt="A87A4697.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4698.JPG" alt="A87A4698.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4699.JPG" alt="A87A4699.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4700.JPG" alt="A87A4700.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4701.JPG" alt="A87A4701.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4702.JPG" alt="A87A4702.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4703.JPG" alt="A87A4703.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4704.JPG" alt="A87A4704.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4705.JPG" alt="A87A4705.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4706.JPG" alt="A87A4706.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4707.JPG" alt="A87A4707.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4708.JPG" alt="A87A4708.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4709.JPG" alt="A87A4709.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4710.JPG" alt="A87A4710.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4711.JPG" alt="A87A4711.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4712.JPG" alt="A87A4712.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4713.JPG" alt="A87A4713.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4714.JPG" alt="A87A4714.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4715.JPG" alt="A87A4715.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4716.JPG" alt="A87A4716.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4717.JPG" alt="A87A4717.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4718.JPG" alt="A87A4718.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4719.JPG" alt="A87A4719.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4720.JPG" alt="A87A4720.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4721.JPG" alt="A87A4721.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4722.JPG" alt="A87A4722.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4723.JPG" alt="A87A4723.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4724.JPG" alt="A87A4724.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4725.JPG" alt="A87A4725.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4726.JPG" alt="A87A4726.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4727.JPG" alt="A87A4727.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4728.JPG" alt="A87A4728.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4729.JPG" alt="A87A4729.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4730.JPG" alt="A87A4730.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4731.JPG" alt="A87A4731.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4732.JPG" alt="A87A4732.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4733.JPG" alt="A87A4733.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4734.JPG" alt="A87A4734.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4735.JPG" alt="A87A4735.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4736.JPG" alt="A87A4736.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4737.JPG" alt="A87A4737.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4738.JPG" alt="A87A4738.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4739.JPG" alt="A87A4739.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4740.JPG" alt="A87A4740.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4741.JPG" alt="A87A4741.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4742.JPG" alt="A87A4742.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4743.JPG" alt="A87A4743.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4744.JPG" alt="A87A4744.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4745.JPG" alt="A87A4745.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4746.JPG" alt="A87A4746.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4747.JPG" alt="A87A4747.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4748.JPG" alt="A87A4748.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4749.JPG" alt="A87A4749.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4750.JPG" alt="A87A4750.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4751.JPG" alt="A87A4751.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4752.JPG" alt="A87A4752.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4753.JPG" alt="A87A4753.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4754.JPG" alt="A87A4754.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4755.JPG" alt="A87A4755.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4756.JPG" alt="A87A4756.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4757.JPG" alt="A87A4757.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4758.JPG" alt="A87A4758.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4759.JPG" alt="A87A4759.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4760.JPG" alt="A87A4760.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4761.JPG" alt="A87A4761.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4762.JPG" alt="A87A4762.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4763.JPG" alt="A87A4763.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4764.JPG" alt="A87A4764.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4765.JPG" alt="A87A4765.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4766.JPG" alt="A87A4766.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4767.JPG" alt="A87A4767.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4768.JPG" alt="A87A4768.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4769.JPG" alt="A87A4769.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4770.JPG" alt="A87A4770.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4771.JPG" alt="A87A4771.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4772.JPG" alt="A87A4772.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4773.JPG" alt="A87A4773.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4774.JPG" alt="A87A4774.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4775.JPG" alt="A87A4775.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4776.JPG" alt="A87A4776.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4777.JPG" alt="A87A4777.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4779.JPG" alt="A87A4779.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4780.JPG" alt="A87A4780.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4781.JPG" alt="A87A4781.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4782.JPG" alt="A87A4782.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4786.JPG" alt="A87A4786.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4787.JPG" alt="A87A4787.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4788.JPG" alt="A87A4788.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4789.JPG" alt="A87A4789.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4790.JPG" alt="A87A4790.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4791.JPG" alt="A87A4791.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4792.JPG" alt="A87A4792.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4793.JPG" alt="A87A4793.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4794.JPG" alt="A87A4794.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4795.JPG" alt="A87A4795.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4796.JPG" alt="A87A4796.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4797.JPG" alt="A87A4797.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4798.JPG" alt="A87A4798.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4799.JPG" alt="A87A4799.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4800.JPG" alt="A87A4800.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4801.JPG" alt="A87A4801.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4802.JPG" alt="A87A4802.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4803.JPG" alt="A87A4803.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4804.JPG" alt="A87A4804.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4805.JPG" alt="A87A4805.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4807.JPG" alt="A87A4807.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4808.JPG" alt="A87A4808.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4809.JPG" alt="A87A4809.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4810.JPG" alt="A87A4810.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4811.JPG" alt="A87A4811.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4812.JPG" alt="A87A4812.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4813.JPG" alt="A87A4813.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4814.JPG" alt="A87A4814.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4815.JPG" alt="A87A4815.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4816.JPG" alt="A87A4816.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4817.JPG" alt="A87A4817.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4818.JPG" alt="A87A4818.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4819.JPG" alt="A87A4819.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4820.JPG" alt="A87A4820.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4821.JPG" alt="A87A4821.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4822.JPG" alt="A87A4822.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4823.JPG" alt="A87A4823.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4824.JPG" alt="A87A4824.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4825.JPG" alt="A87A4825.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4826.JPG" alt="A87A4826.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4828.JPG" alt="A87A4828.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4829.JPG" alt="A87A4829.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4830.JPG" alt="A87A4830.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4831.JPG" alt="A87A4831.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4832.JPG" alt="A87A4832.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4833.JPG" alt="A87A4833.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4835.JPG" alt="A87A4835.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4836.JPG" alt="A87A4836.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4837.JPG" alt="A87A4837.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4838.JPG" alt="A87A4838.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4839.JPG" alt="A87A4839.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4840.JPG" alt="A87A4840.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4841.JPG" alt="A87A4841.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4842.JPG" alt="A87A4842.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4843.JPG" alt="A87A4843.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4844.JPG" alt="A87A4844.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4845.JPG" alt="A87A4845.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4846.JPG" alt="A87A4846.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4847.JPG" alt="A87A4847.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4848.JPG" alt="A87A4848.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4849.JPG" alt="A87A4849.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4850.JPG" alt="A87A4850.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4851.JPG" alt="A87A4851.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4852.JPG" alt="A87A4852.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4853.JPG" alt="A87A4853.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4854.JPG" alt="A87A4854.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4855.JPG" alt="A87A4855.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4856.JPG" alt="A87A4856.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4857.JPG" alt="A87A4857.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4859.JPG" alt="A87A4859.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4860.JPG" alt="A87A4860.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4861.JPG" alt="A87A4861.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4862.JPG" alt="A87A4862.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4863.JPG" alt="A87A4863.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4864.JPG" alt="A87A4864.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4865.JPG" alt="A87A4865.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4866.JPG" alt="A87A4866.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4867.JPG" alt="A87A4867.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4868.JPG" alt="A87A4868.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4869.JPG" alt="A87A4869.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4870.JPG" alt="A87A4870.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4871.JPG" alt="A87A4871.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4872.JPG" alt="A87A4872.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4874.JPG" alt="A87A4874.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4875.JPG" alt="A87A4875.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4876.JPG" alt="A87A4876.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4877.JPG" alt="A87A4877.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4878.JPG" alt="A87A4878.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4879.JPG" alt="A87A4879.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4880.JPG" alt="A87A4880.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4881.JPG" alt="A87A4881.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4882.JPG" alt="A87A4882.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4883.JPG" alt="A87A4883.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4884.JPG" alt="A87A4884.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4885.JPG" alt="A87A4885.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4886.JPG" alt="A87A4886.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4887.JPG" alt="A87A4887.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4888.JPG" alt="A87A4888.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4889.JPG" alt="A87A4889.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4890.JPG" alt="A87A4890.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4891.JPG" alt="A87A4891.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4892.JPG" alt="A87A4892.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4893.JPG" alt="A87A4893.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4894.JPG" alt="A87A4894.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4895.JPG" alt="A87A4895.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4896.JPG" alt="A87A4896.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4897.JPG" alt="A87A4897.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4898.JPG" alt="A87A4898.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4899.JPG" alt="A87A4899.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4900.JPG" alt="A87A4900.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4901.JPG" alt="A87A4901.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4902.JPG" alt="A87A4902.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4903.JPG" alt="A87A4903.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4904.JPG" alt="A87A4904.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4905.JPG" alt="A87A4905.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4906.JPG" alt="A87A4906.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4907.JPG" alt="A87A4907.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4908.JPG" alt="A87A4908.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4909.JPG" alt="A87A4909.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4910.JPG" alt="A87A4910.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4911.JPG" alt="A87A4911.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4912.JPG" alt="A87A4912.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4913.JPG" alt="A87A4913.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4914.JPG" alt="A87A4914.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4915.JPG" alt="A87A4915.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4916.JPG" alt="A87A4916.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4917.JPG" alt="A87A4917.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4918.JPG" alt="A87A4918.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4919.JPG" alt="A87A4919.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4920.JPG" alt="A87A4920.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4921.JPG" alt="A87A4921.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4922.JPG" alt="A87A4922.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4923.JPG" alt="A87A4923.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4924.JPG" alt="A87A4924.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4925.JPG" alt="A87A4925.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4926.JPG" alt="A87A4926.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4927.JPG" alt="A87A4927.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4928.JPG" alt="A87A4928.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4929.JPG" alt="A87A4929.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4930.JPG" alt="A87A4930.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4931.JPG" alt="A87A4931.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4932.JPG" alt="A87A4932.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4933.JPG" alt="A87A4933.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4934.JPG" alt="A87A4934.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4935.JPG" alt="A87A4935.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4936.JPG" alt="A87A4936.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4937.JPG" alt="A87A4937.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4938.JPG" alt="A87A4938.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4939.JPG" alt="A87A4939.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4940.JPG" alt="A87A4940.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4941.JPG" alt="A87A4941.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4942.JPG" alt="A87A4942.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4943.JPG" alt="A87A4943.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4944.JPG" alt="A87A4944.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4945.JPG" alt="A87A4945.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4946.JPG" alt="A87A4946.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4947.JPG" alt="A87A4947.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4948.JPG" alt="A87A4948.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4949.JPG" alt="A87A4949.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4950.JPG" alt="A87A4950.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4951.JPG" alt="A87A4951.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4952.JPG" alt="A87A4952.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4953.JPG" alt="A87A4953.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4954.JPG" alt="A87A4954.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4955.JPG" alt="A87A4955.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4957.JPG" alt="A87A4957.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4958.JPG" alt="A87A4958.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4959.JPG" alt="A87A4959.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4960.JPG" alt="A87A4960.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4961.JPG" alt="A87A4961.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4962.JPG" alt="A87A4962.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4963.JPG" alt="A87A4963.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4964.JPG" alt="A87A4964.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4965.JPG" alt="A87A4965.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4966.JPG" alt="A87A4966.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4967.JPG" alt="A87A4967.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4968.JPG" alt="A87A4968.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4969.JPG" alt="A87A4969.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4970.JPG" alt="A87A4970.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4971.JPG" alt="A87A4971.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4972.JPG" alt="A87A4972.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4973.JPG" alt="A87A4973.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4974.JPG" alt="A87A4974.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4975.JPG" alt="A87A4975.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4976.JPG" alt="A87A4976.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4979.JPG" alt="A87A4979.JPG" loading="lazy">
+  <img src="photos_optimized/Nalugu photos/A87A4980.JPG" alt="A87A4980.JPG" loading="lazy">
+</div>
+<h2 id='marriage pics'>marriage pics</h2>
+<div class='gallery'>
+  <img src="photos_optimized/marriage pics/A87A4906[1].JPG" alt="A87A4906[1].JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5361.JPG" alt="A87A5361.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5362.JPG" alt="A87A5362.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5363.JPG" alt="A87A5363.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5364.JPG" alt="A87A5364.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5365.JPG" alt="A87A5365.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5366.JPG" alt="A87A5366.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5367.JPG" alt="A87A5367.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5368.JPG" alt="A87A5368.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5369.JPG" alt="A87A5369.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5370.JPG" alt="A87A5370.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5371.JPG" alt="A87A5371.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5372.JPG" alt="A87A5372.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5373.JPG" alt="A87A5373.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5374.JPG" alt="A87A5374.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5375.JPG" alt="A87A5375.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5376.JPG" alt="A87A5376.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5377.JPG" alt="A87A5377.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5378.JPG" alt="A87A5378.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5379.JPG" alt="A87A5379.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5380.JPG" alt="A87A5380.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5381.JPG" alt="A87A5381.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5382.JPG" alt="A87A5382.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5383.JPG" alt="A87A5383.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5384.JPG" alt="A87A5384.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5385.JPG" alt="A87A5385.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5386.JPG" alt="A87A5386.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5387.JPG" alt="A87A5387.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5388.JPG" alt="A87A5388.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5389.JPG" alt="A87A5389.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5390.JPG" alt="A87A5390.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5391.JPG" alt="A87A5391.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5392.JPG" alt="A87A5392.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5393.JPG" alt="A87A5393.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5394.JPG" alt="A87A5394.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5395.JPG" alt="A87A5395.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5396.JPG" alt="A87A5396.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5397.JPG" alt="A87A5397.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5398.JPG" alt="A87A5398.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5399.JPG" alt="A87A5399.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5400.JPG" alt="A87A5400.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5401.JPG" alt="A87A5401.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5402.JPG" alt="A87A5402.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5403.JPG" alt="A87A5403.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5404.JPG" alt="A87A5404.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5405.JPG" alt="A87A5405.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5406.JPG" alt="A87A5406.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5407.JPG" alt="A87A5407.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5408.JPG" alt="A87A5408.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5409.JPG" alt="A87A5409.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5410.JPG" alt="A87A5410.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5411.JPG" alt="A87A5411.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5412.JPG" alt="A87A5412.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5413.JPG" alt="A87A5413.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5414.JPG" alt="A87A5414.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5415.JPG" alt="A87A5415.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5416.JPG" alt="A87A5416.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5417.JPG" alt="A87A5417.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5418.JPG" alt="A87A5418.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5419.JPG" alt="A87A5419.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5420.JPG" alt="A87A5420.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5421.JPG" alt="A87A5421.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5422.JPG" alt="A87A5422.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5423.JPG" alt="A87A5423.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5424.JPG" alt="A87A5424.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5425.JPG" alt="A87A5425.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5426.JPG" alt="A87A5426.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5427.JPG" alt="A87A5427.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5428.JPG" alt="A87A5428.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5429.JPG" alt="A87A5429.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5430.JPG" alt="A87A5430.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5434.JPG" alt="A87A5434.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5435.JPG" alt="A87A5435.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5436.JPG" alt="A87A5436.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5437.JPG" alt="A87A5437.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5438.JPG" alt="A87A5438.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5440.JPG" alt="A87A5440.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5441.JPG" alt="A87A5441.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5442.JPG" alt="A87A5442.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5443.JPG" alt="A87A5443.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5444.JPG" alt="A87A5444.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5445.JPG" alt="A87A5445.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5446.JPG" alt="A87A5446.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5447.JPG" alt="A87A5447.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5448.JPG" alt="A87A5448.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5449.JPG" alt="A87A5449.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5450.JPG" alt="A87A5450.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5451.JPG" alt="A87A5451.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5452.JPG" alt="A87A5452.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5453.JPG" alt="A87A5453.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5454.JPG" alt="A87A5454.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5455.JPG" alt="A87A5455.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5456.JPG" alt="A87A5456.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5457.JPG" alt="A87A5457.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5458.JPG" alt="A87A5458.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5459.JPG" alt="A87A5459.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5460.JPG" alt="A87A5460.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5462.JPG" alt="A87A5462.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5463.JPG" alt="A87A5463.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5464.JPG" alt="A87A5464.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5465.JPG" alt="A87A5465.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5466.JPG" alt="A87A5466.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5467.JPG" alt="A87A5467.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5468.JPG" alt="A87A5468.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5469.JPG" alt="A87A5469.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5470.JPG" alt="A87A5470.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5471.JPG" alt="A87A5471.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5472.JPG" alt="A87A5472.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5473.JPG" alt="A87A5473.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5475.JPG" alt="A87A5475.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5476.JPG" alt="A87A5476.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5477.JPG" alt="A87A5477.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5478.JPG" alt="A87A5478.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5479.JPG" alt="A87A5479.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5480.JPG" alt="A87A5480.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5481.JPG" alt="A87A5481.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5482.JPG" alt="A87A5482.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5483.JPG" alt="A87A5483.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5484.JPG" alt="A87A5484.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5487.JPG" alt="A87A5487.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5488.JPG" alt="A87A5488.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5489.JPG" alt="A87A5489.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5490.JPG" alt="A87A5490.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5491.JPG" alt="A87A5491.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5492.JPG" alt="A87A5492.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5493.JPG" alt="A87A5493.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5494.JPG" alt="A87A5494.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5495.JPG" alt="A87A5495.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5496.JPG" alt="A87A5496.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5497.JPG" alt="A87A5497.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5498.JPG" alt="A87A5498.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5499.JPG" alt="A87A5499.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5500.JPG" alt="A87A5500.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5501.JPG" alt="A87A5501.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5502.JPG" alt="A87A5502.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5503.JPG" alt="A87A5503.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5504.JPG" alt="A87A5504.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5505.JPG" alt="A87A5505.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5506.JPG" alt="A87A5506.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5507.JPG" alt="A87A5507.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5508.JPG" alt="A87A5508.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5509.JPG" alt="A87A5509.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5510.JPG" alt="A87A5510.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5511.JPG" alt="A87A5511.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5512.JPG" alt="A87A5512.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5513.JPG" alt="A87A5513.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5514.JPG" alt="A87A5514.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5515.JPG" alt="A87A5515.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5516.JPG" alt="A87A5516.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5517.JPG" alt="A87A5517.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5518.JPG" alt="A87A5518.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5519.JPG" alt="A87A5519.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5520.JPG" alt="A87A5520.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5522.JPG" alt="A87A5522.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5523.JPG" alt="A87A5523.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5524.JPG" alt="A87A5524.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5525.JPG" alt="A87A5525.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5526.JPG" alt="A87A5526.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5527.JPG" alt="A87A5527.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5528.JPG" alt="A87A5528.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5529.JPG" alt="A87A5529.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5530.JPG" alt="A87A5530.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5531.JPG" alt="A87A5531.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5532.JPG" alt="A87A5532.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5533.JPG" alt="A87A5533.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5534.JPG" alt="A87A5534.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5535.JPG" alt="A87A5535.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5537.JPG" alt="A87A5537.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5538.JPG" alt="A87A5538.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5539.JPG" alt="A87A5539.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5540.JPG" alt="A87A5540.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5541.JPG" alt="A87A5541.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5542.JPG" alt="A87A5542.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5543.JPG" alt="A87A5543.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5544.JPG" alt="A87A5544.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5545.JPG" alt="A87A5545.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5546.JPG" alt="A87A5546.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5547.JPG" alt="A87A5547.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5548.JPG" alt="A87A5548.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5549.JPG" alt="A87A5549.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5550.JPG" alt="A87A5550.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5551.JPG" alt="A87A5551.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5552.JPG" alt="A87A5552.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5553.JPG" alt="A87A5553.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5554.JPG" alt="A87A5554.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5555.JPG" alt="A87A5555.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5556.JPG" alt="A87A5556.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5557.JPG" alt="A87A5557.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5558.JPG" alt="A87A5558.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5560.JPG" alt="A87A5560.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5561.JPG" alt="A87A5561.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5562.JPG" alt="A87A5562.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5563.JPG" alt="A87A5563.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5564.JPG" alt="A87A5564.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5565.JPG" alt="A87A5565.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5566.JPG" alt="A87A5566.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5567.JPG" alt="A87A5567.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5568.JPG" alt="A87A5568.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5569.JPG" alt="A87A5569.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5570.JPG" alt="A87A5570.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5571.JPG" alt="A87A5571.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5572.JPG" alt="A87A5572.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5573.JPG" alt="A87A5573.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5574.JPG" alt="A87A5574.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5575.JPG" alt="A87A5575.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5576.JPG" alt="A87A5576.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5577.JPG" alt="A87A5577.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5579.JPG" alt="A87A5579.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5580.JPG" alt="A87A5580.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5581.JPG" alt="A87A5581.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5582.JPG" alt="A87A5582.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5583.JPG" alt="A87A5583.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5584.JPG" alt="A87A5584.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5585.JPG" alt="A87A5585.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5586.JPG" alt="A87A5586.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5587.JPG" alt="A87A5587.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5588.JPG" alt="A87A5588.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5589.JPG" alt="A87A5589.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5590.JPG" alt="A87A5590.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5591.JPG" alt="A87A5591.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5592.JPG" alt="A87A5592.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5593.JPG" alt="A87A5593.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5595.JPG" alt="A87A5595.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5596.JPG" alt="A87A5596.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5597.JPG" alt="A87A5597.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5598.JPG" alt="A87A5598.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5599.JPG" alt="A87A5599.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5600.JPG" alt="A87A5600.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5602.JPG" alt="A87A5602.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5603.JPG" alt="A87A5603.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5604.JPG" alt="A87A5604.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5605.JPG" alt="A87A5605.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5606.JPG" alt="A87A5606.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5607.JPG" alt="A87A5607.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5608.JPG" alt="A87A5608.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5609.JPG" alt="A87A5609.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5610.JPG" alt="A87A5610.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5611.JPG" alt="A87A5611.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5612.JPG" alt="A87A5612.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5613.JPG" alt="A87A5613.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5614.JPG" alt="A87A5614.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5615.JPG" alt="A87A5615.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5618.JPG" alt="A87A5618.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5619.JPG" alt="A87A5619.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5620.JPG" alt="A87A5620.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5621.JPG" alt="A87A5621.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5622.JPG" alt="A87A5622.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5623.JPG" alt="A87A5623.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5624.JPG" alt="A87A5624.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5625.JPG" alt="A87A5625.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5626.JPG" alt="A87A5626.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5627.JPG" alt="A87A5627.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5628.JPG" alt="A87A5628.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5629.JPG" alt="A87A5629.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5630.JPG" alt="A87A5630.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5631.JPG" alt="A87A5631.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5632.JPG" alt="A87A5632.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5634.JPG" alt="A87A5634.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5635.JPG" alt="A87A5635.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5636.JPG" alt="A87A5636.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5637.JPG" alt="A87A5637.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5638.JPG" alt="A87A5638.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5639.JPG" alt="A87A5639.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5640.JPG" alt="A87A5640.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5641.JPG" alt="A87A5641.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5642.JPG" alt="A87A5642.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5643.JPG" alt="A87A5643.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5644.JPG" alt="A87A5644.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5645.JPG" alt="A87A5645.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5646.JPG" alt="A87A5646.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5648.JPG" alt="A87A5648.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5649.JPG" alt="A87A5649.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5650.JPG" alt="A87A5650.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5651.JPG" alt="A87A5651.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5652.JPG" alt="A87A5652.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5653.JPG" alt="A87A5653.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5654.JPG" alt="A87A5654.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5655.JPG" alt="A87A5655.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5656.JPG" alt="A87A5656.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5657.JPG" alt="A87A5657.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5658.JPG" alt="A87A5658.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5659.JPG" alt="A87A5659.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5660.JPG" alt="A87A5660.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5661.JPG" alt="A87A5661.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5662.JPG" alt="A87A5662.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5663.JPG" alt="A87A5663.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5664.JPG" alt="A87A5664.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5665.JPG" alt="A87A5665.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5666.JPG" alt="A87A5666.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5667.JPG" alt="A87A5667.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5668.JPG" alt="A87A5668.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5669.JPG" alt="A87A5669.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5670.JPG" alt="A87A5670.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5671.JPG" alt="A87A5671.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5672.JPG" alt="A87A5672.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5673.JPG" alt="A87A5673.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5674.JPG" alt="A87A5674.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5678.JPG" alt="A87A5678.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5679.JPG" alt="A87A5679.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5680.JPG" alt="A87A5680.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5681.JPG" alt="A87A5681.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5682.JPG" alt="A87A5682.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5683.JPG" alt="A87A5683.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5684.JPG" alt="A87A5684.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/A87A5685.JPG" alt="A87A5685.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8461.JPG" alt="PCST8461.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8462.JPG" alt="PCST8462.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8463.JPG" alt="PCST8463.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8464.JPG" alt="PCST8464.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8465.JPG" alt="PCST8465.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8466.JPG" alt="PCST8466.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8467.JPG" alt="PCST8467.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8468.JPG" alt="PCST8468.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8469.JPG" alt="PCST8469.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8470.JPG" alt="PCST8470.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8471.JPG" alt="PCST8471.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8472.JPG" alt="PCST8472.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8473.JPG" alt="PCST8473.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8474.JPG" alt="PCST8474.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8475.JPG" alt="PCST8475.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8476.JPG" alt="PCST8476.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8477.JPG" alt="PCST8477.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8478.JPG" alt="PCST8478.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8479.JPG" alt="PCST8479.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8480.JPG" alt="PCST8480.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8481.JPG" alt="PCST8481.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8482.JPG" alt="PCST8482.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8483.JPG" alt="PCST8483.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8484.JPG" alt="PCST8484.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8485.JPG" alt="PCST8485.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8486.JPG" alt="PCST8486.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8487.JPG" alt="PCST8487.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8488.JPG" alt="PCST8488.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8489.JPG" alt="PCST8489.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8490.JPG" alt="PCST8490.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8491.JPG" alt="PCST8491.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8492.JPG" alt="PCST8492.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8493.JPG" alt="PCST8493.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8494.JPG" alt="PCST8494.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8495.JPG" alt="PCST8495.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8496.JPG" alt="PCST8496.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8497.JPG" alt="PCST8497.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8498.JPG" alt="PCST8498.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8499.JPG" alt="PCST8499.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8500.JPG" alt="PCST8500.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8501.JPG" alt="PCST8501.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8502.JPG" alt="PCST8502.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8503.JPG" alt="PCST8503.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8504.JPG" alt="PCST8504.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8505.JPG" alt="PCST8505.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8506.JPG" alt="PCST8506.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8507.JPG" alt="PCST8507.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8508.JPG" alt="PCST8508.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8509.JPG" alt="PCST8509.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8510.JPG" alt="PCST8510.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8511.JPG" alt="PCST8511.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8512.JPG" alt="PCST8512.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8513.JPG" alt="PCST8513.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8514.JPG" alt="PCST8514.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8515.JPG" alt="PCST8515.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8516.JPG" alt="PCST8516.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8517.JPG" alt="PCST8517.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8518.JPG" alt="PCST8518.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8519.JPG" alt="PCST8519.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8520.JPG" alt="PCST8520.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8522.JPG" alt="PCST8522.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8523.JPG" alt="PCST8523.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8524.JPG" alt="PCST8524.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8525.JPG" alt="PCST8525.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8526.JPG" alt="PCST8526.JPG" loading="lazy">
+  <img src="photos_optimized/marriage pics/PCST8527.JPG" alt="PCST8527.JPG" loading="lazy">
+</div>
+<h2 id='selected pics'>selected pics</h2>
+<div class='gallery'>
+  <img src="photos_optimized/selected pics/A87A4614.JPG" alt="A87A4614.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4632.JPG" alt="A87A4632.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4639.JPG" alt="A87A4639.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4659.JPG" alt="A87A4659.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4661.JPG" alt="A87A4661.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4673.JPG" alt="A87A4673.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4682.JPG" alt="A87A4682.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4683.JPG" alt="A87A4683.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4698.JPG" alt="A87A4698.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4708.JPG" alt="A87A4708.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4782.JPG" alt="A87A4782.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4807.JPG" alt="A87A4807.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4818.JPG" alt="A87A4818.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4820.JPG" alt="A87A4820.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4823.JPG" alt="A87A4823.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4824.JPG" alt="A87A4824.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4829.JPG" alt="A87A4829.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4831.JPG" alt="A87A4831.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4839.JPG" alt="A87A4839.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4843.JPG" alt="A87A4843.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4845.JPG" alt="A87A4845.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4848.JPG" alt="A87A4848.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4853.JPG" alt="A87A4853.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4862.JPG" alt="A87A4862.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4866.JPG" alt="A87A4866.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4867.JPG" alt="A87A4867.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4868.JPG" alt="A87A4868.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4872.JPG" alt="A87A4872.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4886.JPG" alt="A87A4886.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4888.JPG" alt="A87A4888.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4889.JPG" alt="A87A4889.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4894.JPG" alt="A87A4894.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4904.JPG" alt="A87A4904.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4907.JPG" alt="A87A4907.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4913.JPG" alt="A87A4913.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4931.JPG" alt="A87A4931.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4964.JPG" alt="A87A4964.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4976.JPG" alt="A87A4976.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4989.JPG" alt="A87A4989.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4994.JPG" alt="A87A4994.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A4995.JPG" alt="A87A4995.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5000.JPG" alt="A87A5000.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5002.JPG" alt="A87A5002.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5004.JPG" alt="A87A5004.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5009.JPG" alt="A87A5009.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5012.JPG" alt="A87A5012.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5013.JPG" alt="A87A5013.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5015.JPG" alt="A87A5015.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5017.JPG" alt="A87A5017.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5021.JPG" alt="A87A5021.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5024.JPG" alt="A87A5024.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5025.JPG" alt="A87A5025.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5026.JPG" alt="A87A5026.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5029.JPG" alt="A87A5029.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5031.JPG" alt="A87A5031.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5036.JPG" alt="A87A5036.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5037.JPG" alt="A87A5037.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5040.JPG" alt="A87A5040.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5041.JPG" alt="A87A5041.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5042.JPG" alt="A87A5042.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5044.JPG" alt="A87A5044.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5046.JPG" alt="A87A5046.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5048.JPG" alt="A87A5048.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5049.JPG" alt="A87A5049.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5050.JPG" alt="A87A5050.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5053.JPG" alt="A87A5053.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5055.JPG" alt="A87A5055.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5058.JPG" alt="A87A5058.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5060.JPG" alt="A87A5060.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5062.JPG" alt="A87A5062.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5063.JPG" alt="A87A5063.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5065.JPG" alt="A87A5065.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5067.JPG" alt="A87A5067.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5069.JPG" alt="A87A5069.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5205.JPG" alt="A87A5205.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5206.JPG" alt="A87A5206.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5212.JPG" alt="A87A5212.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5257.jpg" alt="A87A5257.jpg" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5261.JPG" alt="A87A5261.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5278.JPG" alt="A87A5278.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5382.JPG" alt="A87A5382.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5399.JPG" alt="A87A5399.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5437.JPG" alt="A87A5437.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/A87A5466.JPG" alt="A87A5466.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6627.JPG" alt="DSC_6627.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6628.JPG" alt="DSC_6628.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6748.JPG" alt="DSC_6748.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6750.JPG" alt="DSC_6750.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6753.JPG" alt="DSC_6753.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6756.JPG" alt="DSC_6756.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6759.JPG" alt="DSC_6759.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6773.JPG" alt="DSC_6773.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6804.JPG" alt="DSC_6804.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6806.JPG" alt="DSC_6806.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6810.JPG" alt="DSC_6810.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6817.JPG" alt="DSC_6817.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6835.JPG" alt="DSC_6835.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6859.JPG" alt="DSC_6859.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/DSC_6861.JPG" alt="DSC_6861.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7635.JPG" alt="PCST7635.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7643.JPG" alt="PCST7643.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7647.JPG" alt="PCST7647.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7655.JPG" alt="PCST7655.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7657.JPG" alt="PCST7657.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7666.JPG" alt="PCST7666.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7667.JPG" alt="PCST7667.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7671.JPG" alt="PCST7671.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7672.JPG" alt="PCST7672.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7673.JPG" alt="PCST7673.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7675.JPG" alt="PCST7675.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7680.JPG" alt="PCST7680.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7683.JPG" alt="PCST7683.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7690.JPG" alt="PCST7690.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7692.JPG" alt="PCST7692.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7701.JPG" alt="PCST7701.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7702.JPG" alt="PCST7702.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7705.JPG" alt="PCST7705.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7707.JPG" alt="PCST7707.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7708.JPG" alt="PCST7708.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7711.JPG" alt="PCST7711.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7714.JPG" alt="PCST7714.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7715.JPG" alt="PCST7715.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7721.JPG" alt="PCST7721.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7723.JPG" alt="PCST7723.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7738.JPG" alt="PCST7738.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7746.JPG" alt="PCST7746.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7747.JPG" alt="PCST7747.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7749.JPG" alt="PCST7749.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7759.JPG" alt="PCST7759.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7762.JPG" alt="PCST7762.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7763.JPG" alt="PCST7763.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7768.JPG" alt="PCST7768.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7774.JPG" alt="PCST7774.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7778.JPG" alt="PCST7778.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7785.JPG" alt="PCST7785.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7789.JPG" alt="PCST7789.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7795.JPG" alt="PCST7795.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7796.JPG" alt="PCST7796.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7800.JPG" alt="PCST7800.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7802.JPG" alt="PCST7802.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7811.JPG" alt="PCST7811.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7815.JPG" alt="PCST7815.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7819.JPG" alt="PCST7819.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7822.JPG" alt="PCST7822.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7828.JPG" alt="PCST7828.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7833.JPG" alt="PCST7833.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7835.JPG" alt="PCST7835.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7838.JPG" alt="PCST7838.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7845.JPG" alt="PCST7845.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7847.JPG" alt="PCST7847.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7849.JPG" alt="PCST7849.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7854.JPG" alt="PCST7854.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST7897.JPG" alt="PCST7897.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8150.JPG" alt="PCST8150.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8154.JPG" alt="PCST8154.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8160.JPG" alt="PCST8160.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8341.JPG" alt="PCST8341.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8345.JPG" alt="PCST8345.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8350.JPG" alt="PCST8350.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8352.JPG" alt="PCST8352.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8358.JPG" alt="PCST8358.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8361.JPG" alt="PCST8361.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8363.JPG" alt="PCST8363.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8364.JPG" alt="PCST8364.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8370.JPG" alt="PCST8370.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8371.JPG" alt="PCST8371.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8373.JPG" alt="PCST8373.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8377.JPG" alt="PCST8377.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8496.JPG" alt="PCST8496.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8502.JPG" alt="PCST8502.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8505.JPG" alt="PCST8505.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8507.JPG" alt="PCST8507.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8513.JPG" alt="PCST8513.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8516.JPG" alt="PCST8516.JPG" loading="lazy">
+  <img src="photos_optimized/selected pics/PCST8524.JPG" alt="PCST8524.JPG" loading="lazy">
+</div>
+
+  <div class="lightbox" id="lightbox">
+    <span class="close" id="close">&times;</span>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <script>
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const closeBtn = document.getElementById("close");
+
+    document.querySelectorAll(".gallery img").forEach(img => {
+      img.addEventListener("click", () => {
+        lightbox.classList.add("active");
+        lightboxImg.src = img.src;
+      });
+    });
+
+    closeBtn.addEventListener("click", () => {
+      lightbox.classList.remove("active");
+    });
+
+    lightbox.addEventListener("click", (e) => {
+      if (e.target !== lightboxImg) {
+        lightbox.classList.remove("active");
+      }
+    });
+  </script>
+</body>
+</html>
